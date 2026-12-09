@@ -1,0 +1,305 @@
+
+[
+  {
+    "question_id": "Q001",
+    "question": "How many paid leave days are employees eligible for annually?",
+    "expected_answer": "Employees are eligible for 20 paid leave days annually.",
+    "relevant_document_ids": ["HR001"],
+    "department": "HR",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q002",
+    "question": "How far in advance must employees submit leave requests?",
+    "expected_answer": "Employees must submit leave requests through the HR portal at least three working days in advance.",
+    "relevant_document_ids": ["HR001"],
+    "department": "HR",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q003",
+    "question": "How many days per week can employees request remote work?",
+    "expected_answer": "Employees may request remote work up to two days per week, subject to manager approval.",
+    "relevant_document_ids": ["HR002"],
+    "department": "HR",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q004",
+    "question": "What must employees complete before requesting production access?",
+    "expected_answer": "Employees must complete security training and obtain department manager approval before requesting production access.",
+    "relevant_document_ids": ["IT001"],
+    "department": "IT",
+    "question_type": "factual"
+  },
+  {
+    "question_id": "Q005",
+    "question": "Within how many days must employees submit expense reimbursement claims?",
+    "expected_answer": "Claims must be submitted within 30 days of the expense date.",
+    "relevant_document_ids": ["FIN001"],
+    "department": "Finance",
+    "question_type": "factual"
+  },
+
+{
+  "question_id": "Q006",
+  "question": "What are the requirements for production access, and who approves the request?",
+  "expected_answer": "Employees must complete security training and obtain department manager approval. The request is reviewed and approved by the department manager.",
+  "relevant_document_ids": ["IT001"],
+  "department": "IT",
+  "question_type": "multi_part"
+},
+{
+  "question_id": "Q007",
+  "question": "How do employees request leave, and who must approve it?",
+  "expected_answer": "Employees must submit leave requests through the HR portal at least three working days in advance. The reporting manager must approve the request.",
+  "relevant_document_ids": ["HR001"],
+  "department": "HR",
+  "question_type": "multi_part"
+},
+{
+  "question_id": "Q008",
+  "question": "What is the reimbursement submission deadline, and who processes eligible claims?",
+  "expected_answer": "Claims must be submitted within 30 days of the expense date. Finance verifies the claim and processes eligible reimbursements.",
+  "relevant_document_ids": ["FIN001"],
+  "department": "Finance",
+  "question_type": "multi_part"
+},
+{
+  "question_id": "Q009",
+  "question": "What security measures are required for company passwords, and what should employees do if their account is compromised?",
+  "expected_answer": "Passwords must contain at least 12 characters and must not be shared. Multi-factor authentication is mandatory. Suspected account compromise must be reported immediately to the IT security team.",
+  "relevant_document_ids": ["IT002"],
+  "department": "IT",
+  "question_type": "multi_part"
+},
+{
+  "question_id": "Q010",
+  "question": "Who reviews annual budget proposals, and who approves the final budgets?",
+  "expected_answer": "The Finance department reviews proposed budgets, and the Finance Director approves final budgets.",
+  "relevant_document_ids": ["FIN003"],
+  "department": "Finance",
+  "question_type": "multi_part"
+}
+
+,
+{
+  "question_id": "Q011",
+  "question": "How many days are allowed?",
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "What is the employee leave policy?"
+    },
+    {
+      "role": "assistant",
+      "content": "Employees are eligible for 20 paid leave days annually."
+    }
+  ],
+  "expected_answer": "Employees are eligible for 20 paid leave days annually.",
+  "relevant_document_ids": ["HR001"],
+  "department": "HR",
+  "question_type": "follow_up"
+},
+{
+  "question_id": "Q012",
+  "question": "Who approves it?",
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "How do employees request leave?"
+    },
+    {
+      "role": "assistant",
+      "content": "Employees must submit leave requests through the HR portal at least three working days in advance."
+    }
+  ],
+  "expected_answer": "The reporting manager must approve the leave request.",
+  "relevant_document_ids": ["HR001"],
+  "department": "HR",
+  "question_type": "follow_up"
+},
+{
+  "question_id": "Q013",
+  "question": "What happens after approval?",
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "What is the production access request process?"
+    },
+    {
+      "role": "assistant",
+      "content": "Employees submit requests through the internal access portal, and the department manager reviews and approves them."
+    }
+  ],
+  "expected_answer": "The IT Administrator grants production access after approval.",
+  "relevant_document_ids": ["IT001"],
+  "department": "IT",
+  "question_type": "follow_up"
+},
+{
+  "question_id": "Q014",
+  "question": "Who processes them?",
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "What is the expense reimbursement process?"
+    },
+    {
+      "role": "assistant",
+      "content": "Employees must submit claims within 30 days, and the reporting manager must approve them."
+    }
+  ],
+  "expected_answer": "Finance verifies the claim and processes eligible reimbursements.",
+  "relevant_document_ids": ["FIN001"],
+  "department": "Finance",
+  "question_type": "follow_up"
+},
+
+{
+  "question_id": "Q015",
+  "question": "Who handles such reports?",
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "What should employees do if they suspect their account has been compromised?"
+    },
+    {
+      "role": "assistant",
+      "content": "Suspected account compromise must be reported immediately to the IT security team."
+    }
+  ],
+  "expected_answer": "The IT security team handles reports of suspected account compromise.",
+  "relevant_document_ids": ["IT002"],
+  "department": "IT",
+  "question_type": "follow_up"
+}
+
+
+,
+{
+  "question_id": "Q016",
+  "question": "What is the company's maternity leave duration?",
+  "expected_answer": "I don't have enough information to answer this question.",
+  "relevant_document_ids": [],
+  "department": "HR",
+  "question_type": "unanswerable"
+},
+{
+  "question_id": "Q017",
+  "question": "How many days of paternity leave are employees entitled to?",
+  "expected_answer": "I don't have enough information to answer this question.",
+  "relevant_document_ids": [],
+  "department": "HR",
+  "question_type": "unanswerable"
+},
+{
+  "question_id": "Q018",
+  "question": "What is the maximum password age before employees must change their passwords?",
+  "expected_answer": "I don't have enough information to answer this question.",
+  "relevant_document_ids": [],
+  "department": "IT",
+  "question_type": "unanswerable"
+},
+{
+  "question_id": "Q019",
+  "question": "What is the exact monetary limit for expense reimbursement claims?",
+  "expected_answer": "I don't have enough information to answer this question.",
+  "relevant_document_ids": [],
+  "department": "Finance",
+  "question_type": "unanswerable"
+},
+{
+  "question_id": "Q020",
+  "question": "What is the company's annual employee bonus amount?",
+  "expected_answer": "I don't have enough information to answer this question.",
+  "relevant_document_ids": [],
+  "department": "HR",
+  "question_type": "unanswerable"
+}
+
+,
+{
+  "question_id": "Q021",
+  "question": "What should employees do if they experience a workplace policy violation?",
+  "expected_answer": "Employees must report any violations of the workplace conduct policy to their manager or the HR department.",
+  "relevant_document_ids": ["HR008"],
+  "department": "HR",
+  "question_type": "factual"
+},
+{
+  "question_id": "Q022",
+  "question": "Who investigates employee grievances?",
+  "expected_answer": "The HR department investigates all grievances and takes appropriate action.",
+  "relevant_document_ids": ["HR010"],
+  "department": "HR",
+  "question_type": "factual"
+},
+{
+  "question_id": "Q023",
+  "question": "What should employees do if they suspect their account has been compromised?",
+  "expected_answer": "Suspected account compromise must be reported immediately to the IT security team.",
+  "relevant_document_ids": ["IT002"],
+  "department": "IT",
+  "question_type": "factual"
+},
+{
+  "question_id": "Q024",
+  "question": "Who approves invoices that exceed the designated approval threshold?",
+  "expected_answer": "The Finance Manager approves invoices exceeding the designated approval threshold.",
+  "relevant_document_ids": ["FIN002"],
+  "department": "Finance",
+  "question_type": "factual"
+},
+{
+  "question_id": "Q025",
+  "question": "How frequently are employee payroll payments distributed?",
+  "expected_answer": "Payroll is distributed on a bi-weekly basis.",
+  "relevant_document_ids": ["FIN009"],
+  "department": "Finance",
+  "question_type": "factual"
+}
+
+,
+{
+  "question_id": "Q026",
+  "question": "What attendance rate must employees maintain?",
+  "expected_answer": "Employees must maintain a minimum attendance rate of 90%.",
+  "relevant_document_ids": ["HR004"],
+  "department": "HR",
+  "question_type": "factual"
+},
+{
+  "question_id": "Q027",
+  "question": "What are the employee onboarding requirements, and within how many working days must onboarding be completed?",
+  "expected_answer": "New employees must complete onboarding within their first five working days. HR conducts orientation and collects employee documentation, while IT provides system credentials.",
+  "relevant_document_ids": ["HR003"],
+  "department": "HR",
+  "question_type": "multi_part"
+},
+{
+  "question_id": "Q028",
+  "question": "What happens to company data when its retention period expires?",
+  "expected_answer": "Company data must be disposed of securely when the retention period expires.",
+  "relevant_document_ids": ["IT009"],
+  "department": "IT",
+  "question_type": "factual"
+},
+{
+  "question_id": "Q029",
+  "question": "What are the requirements for submitting an expense reimbursement claim?",
+  "expected_answer": "Employees can claim reimbursement for approved business-related expenses. Claims must be submitted within 30 days of the expense date, the reporting manager must approve the claim, and Finance verifies and processes eligible reimbursements.",
+  "relevant_document_ids": ["FIN001"],
+  "department": "Finance",
+  "question_type": "multi_part"
+},
+{
+  "question_id": "Q030",
+  "question": "What is the company's policy on installing unapproved software?",
+  "expected_answer": "Only approved software can be installed on company devices. Employees must not install software without IT approval.",
+  "relevant_document_ids": ["IT006"],
+  "department": "IT",
+  "question_type": "factual"
+}
+
+]

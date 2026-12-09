@@ -1,0 +1,14 @@
+Production Access Policy
+
+
+            PRODUCTION ACCESS POLICY
+
+            Employees must complete security training and
+            obtain department manager approval.
+
+            Requests must be submitted through the internal
+            access portal.
+
+            The department manager reviews the request.
+            IT Administrator grants access after approval.
+            

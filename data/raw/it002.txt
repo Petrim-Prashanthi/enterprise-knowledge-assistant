@@ -1,0 +1,15 @@
+Password Security Policy
+
+
+            PASSWORD SECURITY POLICY
+
+            Passwords must contain at least 12 characters.
+
+            Employees must not share their passwords.
+
+            Multi-factor authentication is mandatory for
+            accessing company systems.
+
+            Suspected account compromise must be reported
+            immediately to the IT security team.
+            

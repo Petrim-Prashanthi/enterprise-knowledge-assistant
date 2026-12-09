@@ -1,0 +1,1204 @@
+[
+    {
+        "question_id": "Q001",
+        "question": "How many paid leave days are employees eligible for annually?",
+        "expected_answer": "Employees are eligible for 20 paid leave days annually.",
+        "rewritten_query": "What is the annual paid leave entitlement for employees?",
+        "retrieved_document_ids": [
+            "HR001",
+            "HR006",
+            "HR005"
+        ],
+        "answer": "Employees are entitled to 20 paid leave days per year.",
+        "citations": [
+            {
+                "document_id": "HR001",
+                "source": "hr001.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR001\nDepartment: HR\nTitle: Employee Leave Policy\nContent: EMPLOYEE LEAVE POLICY\nEmployees are eligible for 20 paid leave days annually.\nEmployees must submit leave requests through the\nHR portal at least three working days in advance.\nThe reporting manager must approve the request.\nEmergency leave must be reported to the manager\nas soon as possible."
+            },
+            {
+                "document_id": "HR006",
+                "source": "hr006.docx",
+                "department": "HR",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Employee Benefits Policy\nEMPLOYEE BENEFITS POLICY\nEmployees are eligible for a comprehensive benefits package.\nThe benefits package includes health insurance, retirement plans, and paid time off.\nEmployees must enroll in benefits during their first month of employment."
+            },
+            {
+                "document_id": "HR005",
+                "source": "hr005.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Performance Review Policy\nPERFORMANCE REVIEW POLICY\nEmployees will receive annual performance reviews.\nReviews are conducted by the employee's direct manager.\nEmployees must prepare for reviews by documenting their achievements."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "HR001"
+        ],
+        "department": "HR",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q002",
+        "question": "How far in advance must employees submit leave requests?",
+        "expected_answer": "Employees must submit leave requests through the HR portal at least three working days in advance.",
+        "rewritten_query": "What is the required notice period for employees to submit leave requests?",
+        "retrieved_document_ids": [
+            "HR001",
+            "HR004",
+            "HR009"
+        ],
+        "answer": "Employees must submit leave requests through the HR portal at least **three working days in advance**.",
+        "citations": [
+            {
+                "document_id": "HR001",
+                "source": "hr001.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR001\nDepartment: HR\nTitle: Employee Leave Policy\nContent: EMPLOYEE LEAVE POLICY\nEmployees are eligible for 20 paid leave days annually.\nEmployees must submit leave requests through the\nHR portal at least three working days in advance.\nThe reporting manager must approve the request.\nEmergency leave must be reported to the manager\nas soon as possible."
+            },
+            {
+                "document_id": "HR004",
+                "source": "hr004.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR004\nDepartment: HR\nTitle: Employee Attendance Policy\nContent: EMPLOYEE ATTENDANCE POLICY\nEmployees must maintain a minimum attendance rate of 90%.\nLate arrivals must be reported to the manager within 24 hours.\nEmployees are expected to notify their manager in case of absence."
+            },
+            {
+                "document_id": "HR009",
+                "source": "hr009.pdf",
+                "department": "HR",
+                "file_type": "pdf",
+                "chunk_id": 0,
+                "supporting_content": "Training and Development Policy\nTRAINING AND DEVELOPMENT POLICY\nEmployees are encouraged to participate in training and development opportunities to enhance their s\nThe company provides various training programs, including technical skills development, leadership t\nEmployees must complete required training within the specified timeframes."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "HR001"
+        ],
+        "department": "HR",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q003",
+        "question": "How many days per week can employees request remote work?",
+        "expected_answer": "Employees may request remote work up to two days per week, subject to manager approval.",
+        "rewritten_query": "What is the maximum number of days per week that employees can request to work remotely?",
+        "retrieved_document_ids": [
+            "HR002",
+            "HR001"
+        ],
+        "answer": "Employees can request to work remotely for a maximum of **two days per week**.",
+        "citations": [
+            {
+                "document_id": "HR002",
+                "source": "hr002.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Remote Work Policy\nREMOTE WORK POLICY\nEmployees may request remote work up to two days\nper week, subject to manager approval.\nEmployees must remain available during official\nworking hours.\nCompany devices must be used for work-related tasks."
+            },
+            {
+                "document_id": "HR001",
+                "source": "hr001.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Employee Leave Policy\nEMPLOYEE LEAVE POLICY\nEmployees are eligible for 20 paid leave days annually.\nEmployees must submit leave requests through the\nHR portal at least three working days in advance.\nThe reporting manager must approve the request.\nEmergency leave must be reported to the manager\nas soon as possible."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "HR002"
+        ],
+        "department": "HR",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q004",
+        "question": "What must employees complete before requesting production access?",
+        "expected_answer": "Employees must complete security training and obtain department manager approval before requesting production access.",
+        "rewritten_query": "What steps must employees complete before requesting production access?",
+        "retrieved_document_ids": [
+            "IT001",
+            "IT008"
+        ],
+        "answer": "Employees must first complete security training and obtain approval from their department manager.",
+        "citations": [
+            {
+                "document_id": "IT001",
+                "source": "it001.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Production Access Policy\nPRODUCTION ACCESS POLICY\nEmployees must complete security training and\nobtain department manager approval.\nRequests must be submitted through the internal\naccess portal.\nThe department manager reviews the request.\nIT Administrator grants access after approval."
+            },
+            {
+                "document_id": "IT008",
+                "source": "it008.docx",
+                "department": "IT",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Access Control Policy\nACCESS CONTROL POLICY\nAccess to company resources is restricted to authorized users only.\nAll access attempts must be logged and monitored.\nThe IT department is responsible for managing access control."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "IT001"
+        ],
+        "department": "IT",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q005",
+        "question": "Within how many days must employees submit expense reimbursement claims?",
+        "expected_answer": "Claims must be submitted within 30 days of the expense date.",
+        "rewritten_query": "What is the deadline in days for employees to submit expense reimbursement claims?",
+        "retrieved_document_ids": [
+            "FIN001",
+            "FIN004"
+        ],
+        "answer": "Employees must submit reimbursement claims within **30 days** of the expense date.",
+        "citations": [
+            {
+                "document_id": "FIN001",
+                "source": "fin001.txt",
+                "department": "Finance",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Expense Reimbursement Policy\nEXPENSE REIMBURSEMENT POLICY\nEmployees can claim reimbursement for approved\nbusiness-related expenses.\nClaims must be submitted within 30 days of\nthe expense date.\nThe reporting manager must approve the claim.\nFinance verifies the claim and processes\neligible reimbursements."
+            },
+            {
+                "document_id": "FIN004",
+                "source": "fin004.csv",
+                "department": "Finance",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: FIN004\nDepartment: Finance\nTitle: Travel Expense Policy\nContent: TRAVEL EXPENSE POLICY\nEmployees can claim reimbursement for approved\nbusiness-related travel expenses.\nClaims must be submitted within 30 days of\nthe expense date.\nThe reporting manager must approve the claim.\nFinance verifies the claim and processes\neligible reimbursements."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "FIN001"
+        ],
+        "department": "Finance",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q006",
+        "question": "What are the requirements for production access, and who approves the request?",
+        "expected_answer": "Employees must complete security training and obtain department manager approval. The request is reviewed and approved by the department manager.",
+        "rewritten_query": "What are the requirements to obtain production access, and who approves the request?",
+        "retrieved_document_ids": [
+            "IT001",
+            "IT008"
+        ],
+        "answer": "Requirements: Employees must complete security training, submit a request through the internal access portal, and obtain department‑manager approval.  \nApproval: The department manager reviews and approves the request (the IT Administrator then grants access).",
+        "citations": [
+            {
+                "document_id": "IT001",
+                "source": "it001.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Production Access Policy\nPRODUCTION ACCESS POLICY\nEmployees must complete security training and\nobtain department manager approval.\nRequests must be submitted through the internal\naccess portal.\nThe department manager reviews the request.\nIT Administrator grants access after approval."
+            },
+            {
+                "document_id": "IT008",
+                "source": "it008.docx",
+                "department": "IT",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Access Control Policy\nACCESS CONTROL POLICY\nAccess to company resources is restricted to authorized users only.\nAll access attempts must be logged and monitored.\nThe IT department is responsible for managing access control."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "IT001"
+        ],
+        "department": "IT",
+        "question_type": "multi_part"
+    },
+    {
+        "question_id": "Q007",
+        "question": "How do employees request leave, and who must approve it?",
+        "expected_answer": "Employees must submit leave requests through the HR portal at least three working days in advance. The reporting manager must approve the request.",
+        "rewritten_query": "What is the procedure for employees to request leave, and who is responsible for approving it?",
+        "retrieved_document_ids": [
+            "HR001",
+            "HR002",
+            "HR007"
+        ],
+        "answer": "Employees must submit leave requests through the HR portal at least three working days in advance, and the reporting manager is responsible for approving the request.",
+        "citations": [
+            {
+                "document_id": "HR001",
+                "source": "hr001.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR001\nDepartment: HR\nTitle: Employee Leave Policy\nContent: EMPLOYEE LEAVE POLICY\nEmployees are eligible for 20 paid leave days annually.\nEmployees must submit leave requests through the\nHR portal at least three working days in advance.\nThe reporting manager must approve the request.\nEmergency leave must be reported to the manager\nas soon as possible."
+            },
+            {
+                "document_id": "HR002",
+                "source": "hr002.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR002\nDepartment: HR\nTitle: Remote Work Policy\nContent: REMOTE WORK POLICY\nEmployees may request remote work up to two days\nper week, subject to manager approval.\nEmployees must remain available during official\nworking hours.\nCompany devices must be used for work-related tasks."
+            },
+            {
+                "document_id": "HR007",
+                "source": "hr007.docx",
+                "department": "HR",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Recruitment Policy\nRECRUITMENT POLICY\nThe company follows a structured recruitment process to attract and select qualified candidates.\nAll job postings must be approved by the relevant department head.\nThe HR department is responsible for coordinating the recruitment process."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "HR001"
+        ],
+        "department": "HR",
+        "question_type": "multi_part"
+    },
+    {
+        "question_id": "Q008",
+        "question": "What is the reimbursement submission deadline, and who processes eligible claims?",
+        "expected_answer": "Claims must be submitted within 30 days of the expense date. Finance verifies the claim and processes eligible reimbursements.",
+        "rewritten_query": "What is the reimbursement submission deadline, and who processes eligible claims?",
+        "retrieved_document_ids": [
+            "FIN004",
+            "FIN001",
+            "FIN007"
+        ],
+        "answer": "The reimbursement must be submitted within **30 days of the expense date**.  \nEligible claims are **verified and processed by the Finance department**.",
+        "citations": [
+            {
+                "document_id": "FIN004",
+                "source": "fin004.docx",
+                "department": "Finance",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Travel Expense Policy\nTRAVEL EXPENSE POLICY\nEmployees can claim reimbursement for approved\nbusiness-related travel expenses.\nClaims must be submitted within 30 days of\nthe expense date.\nThe reporting manager must approve the claim.\nFinance verifies the claim and processes\neligible reimbursements."
+            },
+            {
+                "document_id": "FIN001",
+                "source": "fin001.csv",
+                "department": "Finance",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: FIN001\nDepartment: Finance\nTitle: Expense Reimbursement Policy\nContent: EXPENSE REIMBURSEMENT POLICY\nEmployees can claim reimbursement for approved\nbusiness-related expenses.\nClaims must be submitted within 30 days of\nthe expense date.\nThe reporting manager must approve the claim.\nFinance verifies the claim and processes\neligible reimbursements."
+            },
+            {
+                "document_id": "FIN007",
+                "source": "fin007.docx",
+                "department": "Finance",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Payment Processing Policy\nPAYMENT PROCESSING POLICY\nAll payment requests must be submitted through the approved system.\nThe Finance department is responsible for processing payments.\nPayments are made on a weekly basis.\nAny discrepancies must be reported to the Finance department."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "FIN001"
+        ],
+        "department": "Finance",
+        "question_type": "multi_part"
+    },
+    {
+        "question_id": "Q009",
+        "question": "What security measures are required for company passwords, and what should employees do if their account is compromised?",
+        "expected_answer": "Passwords must contain at least 12 characters and must not be shared. Multi-factor authentication is mandatory. Suspected account compromise must be reported immediately to the IT security team.",
+        "rewritten_query": "What security measures must be implemented for company passwords, and what steps should employees take if their account is compromised?",
+        "retrieved_document_ids": [
+            "IT002",
+            "IT008"
+        ],
+        "answer": "**Password security measures:**\n- Passwords must be at least **12 characters** long.  \n- Employees **must not share** their passwords.  \n- **Multi‑factor authentication (MFA)** is required for accessing company systems.  \n\n**If an account is suspected to be compromised:**\n- Employees must **report it immediately** to the IT security team.",
+        "citations": [
+            {
+                "document_id": "IT002",
+                "source": "it002.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Password Security Policy\nPASSWORD SECURITY POLICY\nPasswords must contain at least 12 characters.\nEmployees must not share their passwords.\nMulti-factor authentication is mandatory for\naccessing company systems.\nSuspected account compromise must be reported\nimmediately to the IT security team."
+            },
+            {
+                "document_id": "IT008",
+                "source": "it008.docx",
+                "department": "IT",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Access Control Policy\nACCESS CONTROL POLICY\nAccess to company resources is restricted to authorized users only.\nAll access attempts must be logged and monitored.\nThe IT department is responsible for managing access control."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "IT002"
+        ],
+        "department": "IT",
+        "question_type": "multi_part"
+    },
+    {
+        "question_id": "Q010",
+        "question": "Who reviews annual budget proposals, and who approves the final budgets?",
+        "expected_answer": "The Finance department reviews proposed budgets, and the Finance Director approves final budgets.",
+        "rewritten_query": "Which roles or positions are responsible for reviewing annual budget proposals, and which roles or positions are responsible for approving the final budgets?",
+        "retrieved_document_ids": [
+            "FIN003",
+            "FIN010"
+        ],
+        "answer": "The **Finance department** is responsible for reviewing the annual budget proposals, while the **Finance Director** is responsible for approving the final budgets.",
+        "citations": [
+            {
+                "document_id": "FIN003",
+                "source": "fin003.txt",
+                "department": "Finance",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Budget Approval Policy\nBUDGET APPROVAL POLICY\nDepartments must submit annual budget proposals\nto the Finance department.\nFinance reviews proposed budgets.\nThe Finance Director approves final budgets.\nAdditional budget requests require separate\napproval."
+            },
+            {
+                "document_id": "FIN010",
+                "source": "fin010.csv",
+                "department": "Finance",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: FIN010\nDepartment: Finance\nTitle: Financial Reporting Policy\nContent: FINANCIAL REPORTING POLICY\nAll financial reports must be submitted according to the established schedule.\nThe Finance department is responsible for compiling and reviewing financial reports.\nReports are distributed to relevant stakeholders on a monthly basis.\nAny discrepancies must be reported to the Finance department."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "FIN003"
+        ],
+        "department": "Finance",
+        "question_type": "multi_part"
+    },
+    {
+        "question_id": "Q011",
+        "question": "How many days are allowed?",
+        "expected_answer": "Employees are eligible for 20 paid leave days annually.",
+        "rewritten_query": "How many paid leave days are employees allowed annually?",
+        "retrieved_document_ids": [
+            "HR001",
+            "HR002",
+            "HR006"
+        ],
+        "answer": "Employees are allowed **20 paid leave days annually**.",
+        "citations": [
+            {
+                "document_id": "HR001",
+                "source": "hr001.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Employee Leave Policy\nEMPLOYEE LEAVE POLICY\nEmployees are eligible for 20 paid leave days annually.\nEmployees must submit leave requests through the\nHR portal at least three working days in advance.\nThe reporting manager must approve the request.\nEmergency leave must be reported to the manager\nas soon as possible."
+            },
+            {
+                "document_id": "HR002",
+                "source": "hr002.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR002\nDepartment: HR\nTitle: Remote Work Policy\nContent: REMOTE WORK POLICY\nEmployees may request remote work up to two days\nper week, subject to manager approval.\nEmployees must remain available during official\nworking hours.\nCompany devices must be used for work-related tasks."
+            },
+            {
+                "document_id": "HR006",
+                "source": "hr006.docx",
+                "department": "HR",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Employee Benefits Policy\nEMPLOYEE BENEFITS POLICY\nEmployees are eligible for a comprehensive benefits package.\nThe benefits package includes health insurance, retirement plans, and paid time off.\nEmployees must enroll in benefits during their first month of employment."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "HR001"
+        ],
+        "department": "HR",
+        "question_type": "follow_up"
+    },
+    {
+        "question_id": "Q012",
+        "question": "Who approves it?",
+        "expected_answer": "The reporting manager must approve the leave request.",
+        "rewritten_query": "Who approves the leave request submitted by employees?",
+        "retrieved_document_ids": [
+            "HR001",
+            "HR010"
+        ],
+        "answer": "The leave request must be approved by the employee’s reporting manager.",
+        "citations": [
+            {
+                "document_id": "HR001",
+                "source": "hr001.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR001\nDepartment: HR\nTitle: Employee Leave Policy\nContent: EMPLOYEE LEAVE POLICY\nEmployees are eligible for 20 paid leave days annually.\nEmployees must submit leave requests through the\nHR portal at least three working days in advance.\nThe reporting manager must approve the request.\nEmergency leave must be reported to the manager\nas soon as possible."
+            },
+            {
+                "document_id": "HR010",
+                "source": "hr010.docx",
+                "department": "HR",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Employee Grievance Policy\nEMPLOYEE GRIEVANCE POLICY\nEmployees have the right to file grievances regarding workplace issues.\nAll grievances must be submitted in writing and include relevant details.\nThe HR department will investigate all grievances and take appropriate action."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "HR001"
+        ],
+        "department": "HR",
+        "question_type": "follow_up"
+    },
+    {
+        "question_id": "Q013",
+        "question": "What happens after approval?",
+        "expected_answer": "The IT Administrator grants production access after approval.",
+        "rewritten_query": "What happens after the department manager approves a production access request?",
+        "retrieved_document_ids": [
+            "IT001",
+            "IT008"
+        ],
+        "answer": "After the department manager approves the request, the IT Administrator grants access.",
+        "citations": [
+            {
+                "document_id": "IT001",
+                "source": "it001.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Production Access Policy\nPRODUCTION ACCESS POLICY\nEmployees must complete security training and\nobtain department manager approval.\nRequests must be submitted through the internal\naccess portal.\nThe department manager reviews the request.\nIT Administrator grants access after approval."
+            },
+            {
+                "document_id": "IT008",
+                "source": "it008.docx",
+                "department": "IT",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Access Control Policy\nACCESS CONTROL POLICY\nAccess to company resources is restricted to authorized users only.\nAll access attempts must be logged and monitored.\nThe IT department is responsible for managing access control."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "IT001"
+        ],
+        "department": "IT",
+        "question_type": "follow_up"
+    },
+    {
+        "question_id": "Q014",
+        "question": "Who processes them?",
+        "expected_answer": "Finance verifies the claim and processes eligible reimbursements.",
+        "rewritten_query": "Who processes the expense reimbursement claims?",
+        "retrieved_document_ids": [
+            "FIN001",
+            "FIN004"
+        ],
+        "answer": "Finance processes the expense reimbursement claims.",
+        "citations": [
+            {
+                "document_id": "FIN001",
+                "source": "fin001.txt",
+                "department": "Finance",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Expense Reimbursement Policy\nEXPENSE REIMBURSEMENT POLICY\nEmployees can claim reimbursement for approved\nbusiness-related expenses.\nClaims must be submitted within 30 days of\nthe expense date.\nThe reporting manager must approve the claim.\nFinance verifies the claim and processes\neligible reimbursements."
+            },
+            {
+                "document_id": "FIN004",
+                "source": "fin004.csv",
+                "department": "Finance",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: FIN004\nDepartment: Finance\nTitle: Travel Expense Policy\nContent: TRAVEL EXPENSE POLICY\nEmployees can claim reimbursement for approved\nbusiness-related travel expenses.\nClaims must be submitted within 30 days of\nthe expense date.\nThe reporting manager must approve the claim.\nFinance verifies the claim and processes\neligible reimbursements."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "FIN001"
+        ],
+        "department": "Finance",
+        "question_type": "follow_up"
+    },
+    {
+        "question_id": "Q015",
+        "question": "Who handles such reports?",
+        "expected_answer": "The IT security team handles reports of suspected account compromise.",
+        "rewritten_query": "Which team handles reports of suspected account compromise?",
+        "retrieved_document_ids": [
+            "IT002",
+            "IT003",
+            "IT008",
+            "IT009"
+        ],
+        "answer": "The IT security team handles reports of suspected account compromise.",
+        "citations": [
+            {
+                "document_id": "IT002",
+                "source": "it002.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Password Security Policy\nPASSWORD SECURITY POLICY\nPasswords must contain at least 12 characters.\nEmployees must not share their passwords.\nMulti-factor authentication is mandatory for\naccessing company systems.\nSuspected account compromise must be reported\nimmediately to the IT security team."
+            },
+            {
+                "document_id": "IT003",
+                "source": "it003.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Incident Response Policy\nINCIDENT RESPONSE POLICY\nSecurity incidents must be reported to the\nIT security team immediately.\nThe security team investigates the incident.\nCritical incidents must be escalated to the\nIT Security Manager.\nAll incidents must be documented."
+            },
+            {
+                "document_id": "IT008",
+                "source": "it008.docx",
+                "department": "IT",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Access Control Policy\nACCESS CONTROL POLICY\nAccess to company resources is restricted to authorized users only.\nAll access attempts must be logged and monitored.\nThe IT department is responsible for managing access control."
+            },
+            {
+                "document_id": "IT009",
+                "source": "it009.pdf",
+                "department": "IT",
+                "file_type": "pdf",
+                "chunk_id": 0,
+                "supporting_content": "Data Retention Policy\nDATA RETENTION POLICY\nCompany data must be retained for the required period.\nData must be disposed of securely when the retention period expires.\nThe IT department is responsible for managing data retention."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "IT002"
+        ],
+        "department": "IT",
+        "question_type": "follow_up"
+    },
+    {
+        "question_id": "Q016",
+        "question": "What is the company's maternity leave duration?",
+        "expected_answer": "I don't have enough information to answer this question.",
+        "rewritten_query": "What is the duration of the company's maternity leave?",
+        "retrieved_document_ids": [
+            "HR001",
+            "HR002",
+            "HR007"
+        ],
+        "answer": "I don't have enough information to provide a reliable answer.",
+        "citations": [
+            {
+                "document_id": "HR001",
+                "source": "hr001.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Employee Leave Policy\nEMPLOYEE LEAVE POLICY\nEmployees are eligible for 20 paid leave days annually.\nEmployees must submit leave requests through the\nHR portal at least three working days in advance.\nThe reporting manager must approve the request.\nEmergency leave must be reported to the manager\nas soon as possible."
+            },
+            {
+                "document_id": "HR002",
+                "source": "hr002.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR002\nDepartment: HR\nTitle: Remote Work Policy\nContent: REMOTE WORK POLICY\nEmployees may request remote work up to two days\nper week, subject to manager approval.\nEmployees must remain available during official\nworking hours.\nCompany devices must be used for work-related tasks."
+            },
+            {
+                "document_id": "HR007",
+                "source": "hr007.docx",
+                "department": "HR",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Recruitment Policy\nRECRUITMENT POLICY\nThe company follows a structured recruitment process to attract and select qualified candidates.\nAll job postings must be approved by the relevant department head.\nThe HR department is responsible for coordinating the recruitment process."
+            }
+        ],
+        "grounding_result": "NOT SUPPORTED",
+        "relevant_document_ids": [],
+        "department": "HR",
+        "question_type": "unanswerable"
+    },
+    {
+        "question_id": "Q017",
+        "question": "How many days of paternity leave are employees entitled to?",
+        "expected_answer": "I don't have enough information to answer this question.",
+        "rewritten_query": "What is the number of days of paternity leave that employees are entitled to?",
+        "retrieved_document_ids": [
+            "HR001",
+            "HR002",
+            "HR004"
+        ],
+        "answer": "I don't have enough information to provide a reliable answer.",
+        "citations": [
+            {
+                "document_id": "HR001",
+                "source": "hr001.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR001\nDepartment: HR\nTitle: Employee Leave Policy\nContent: EMPLOYEE LEAVE POLICY\nEmployees are eligible for 20 paid leave days annually.\nEmployees must submit leave requests through the\nHR portal at least three working days in advance.\nThe reporting manager must approve the request.\nEmergency leave must be reported to the manager\nas soon as possible."
+            },
+            {
+                "document_id": "HR002",
+                "source": "hr002.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR002\nDepartment: HR\nTitle: Remote Work Policy\nContent: REMOTE WORK POLICY\nEmployees may request remote work up to two days\nper week, subject to manager approval.\nEmployees must remain available during official\nworking hours.\nCompany devices must be used for work-related tasks."
+            },
+            {
+                "document_id": "HR004",
+                "source": "hr004.docx",
+                "department": "HR",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Employee Attendance Policy\nEMPLOYEE ATTENDANCE POLICY\nEmployees must maintain a minimum attendance rate of 90%.\nLate arrivals must be reported to the manager within 24 hours.\nEmployees are expected to notify their manager in case of absence."
+            }
+        ],
+        "grounding_result": "NOT SUPPORTED",
+        "relevant_document_ids": [],
+        "department": "HR",
+        "question_type": "unanswerable"
+    },
+    {
+        "question_id": "Q018",
+        "question": "What is the maximum password age before employees must change their passwords?",
+        "expected_answer": "I don't have enough information to answer this question.",
+        "rewritten_query": "What is the maximum password age employees must use before they are required to change their passwords?",
+        "retrieved_document_ids": [
+            "IT002",
+            "IT008",
+            "IT009"
+        ],
+        "answer": "I don't have enough information to provide a reliable answer.",
+        "citations": [
+            {
+                "document_id": "IT002",
+                "source": "it002.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Password Security Policy\nPASSWORD SECURITY POLICY\nPasswords must contain at least 12 characters.\nEmployees must not share their passwords.\nMulti-factor authentication is mandatory for\naccessing company systems.\nSuspected account compromise must be reported\nimmediately to the IT security team."
+            },
+            {
+                "document_id": "IT008",
+                "source": "it008.docx",
+                "department": "IT",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Access Control Policy\nACCESS CONTROL POLICY\nAccess to company resources is restricted to authorized users only.\nAll access attempts must be logged and monitored.\nThe IT department is responsible for managing access control."
+            },
+            {
+                "document_id": "IT009",
+                "source": "it009.pdf",
+                "department": "IT",
+                "file_type": "pdf",
+                "chunk_id": 0,
+                "supporting_content": "Data Retention Policy\nDATA RETENTION POLICY\nCompany data must be retained for the required period.\nData must be disposed of securely when the retention period expires.\nThe IT department is responsible for managing data retention."
+            }
+        ],
+        "grounding_result": "NOT SUPPORTED",
+        "relevant_document_ids": [],
+        "department": "IT",
+        "question_type": "unanswerable"
+    },
+    {
+        "question_id": "Q019",
+        "question": "What is the exact monetary limit for expense reimbursement claims?",
+        "expected_answer": "I don't have enough information to answer this question.",
+        "rewritten_query": "What is the exact monetary limit for expense reimbursement claims?",
+        "retrieved_document_ids": [
+            "FIN001",
+            "FIN004"
+        ],
+        "answer": "I don't have enough information to provide a reliable answer.",
+        "citations": [
+            {
+                "document_id": "FIN001",
+                "source": "fin001.txt",
+                "department": "Finance",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Expense Reimbursement Policy\nEXPENSE REIMBURSEMENT POLICY\nEmployees can claim reimbursement for approved\nbusiness-related expenses.\nClaims must be submitted within 30 days of\nthe expense date.\nThe reporting manager must approve the claim.\nFinance verifies the claim and processes\neligible reimbursements."
+            },
+            {
+                "document_id": "FIN004",
+                "source": "fin004.csv",
+                "department": "Finance",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: FIN004\nDepartment: Finance\nTitle: Travel Expense Policy\nContent: TRAVEL EXPENSE POLICY\nEmployees can claim reimbursement for approved\nbusiness-related travel expenses.\nClaims must be submitted within 30 days of\nthe expense date.\nThe reporting manager must approve the claim.\nFinance verifies the claim and processes\neligible reimbursements."
+            }
+        ],
+        "grounding_result": "NOT SUPPORTED",
+        "relevant_document_ids": [],
+        "department": "Finance",
+        "question_type": "unanswerable"
+    },
+    {
+        "question_id": "Q020",
+        "question": "What is the company's annual employee bonus amount?",
+        "expected_answer": "I don't have enough information to answer this question.",
+        "rewritten_query": "What is the company's annual employee bonus amount?",
+        "retrieved_document_ids": [
+            "HR001",
+            "HR005",
+            "HR006",
+            "HR009"
+        ],
+        "answer": "I don't have enough information to provide a reliable answer.",
+        "citations": [
+            {
+                "document_id": "HR001",
+                "source": "hr001.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR001\nDepartment: HR\nTitle: Employee Leave Policy\nContent: EMPLOYEE LEAVE POLICY\nEmployees are eligible for 20 paid leave days annually.\nEmployees must submit leave requests through the\nHR portal at least three working days in advance.\nThe reporting manager must approve the request.\nEmergency leave must be reported to the manager\nas soon as possible."
+            },
+            {
+                "document_id": "HR005",
+                "source": "hr005.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Performance Review Policy\nPERFORMANCE REVIEW POLICY\nEmployees will receive annual performance reviews.\nReviews are conducted by the employee's direct manager.\nEmployees must prepare for reviews by documenting their achievements."
+            },
+            {
+                "document_id": "HR006",
+                "source": "hr006.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR006\nDepartment: HR\nTitle: Employee Benefits Policy\nContent: EMPLOYEE BENEFITS POLICY\nEmployees are eligible for a comprehensive benefits package.\nThe benefits package includes health insurance, retirement plans, and paid time off.\nEmployees must enroll in benefits during their first month of employment."
+            },
+            {
+                "document_id": "HR009",
+                "source": "hr009.pdf",
+                "department": "HR",
+                "file_type": "pdf",
+                "chunk_id": 0,
+                "supporting_content": "Training and Development Policy\nTRAINING AND DEVELOPMENT POLICY\nEmployees are encouraged to participate in training and development opportunities to enhance their s\nThe company provides various training programs, including technical skills development, leadership t\nEmployees must complete required training within the specified timeframes."
+            }
+        ],
+        "grounding_result": "NOT SUPPORTED",
+        "relevant_document_ids": [],
+        "department": "HR",
+        "question_type": "unanswerable"
+    },
+    {
+        "question_id": "Q021",
+        "question": "What should employees do if they experience a workplace policy violation?",
+        "expected_answer": "Employees must report any violations of the workplace conduct policy to their manager or the HR department.",
+        "rewritten_query": "What steps should an employee take if they encounter a violation of workplace policies?",
+        "retrieved_document_ids": [
+            "HR008",
+            "HR010"
+        ],
+        "answer": "Employees should:\n\n1. **Report the violation** – Tell their manager or the HR department.  \n2. **File a written grievance** – Submit a written complaint that includes relevant details.  \n3. **Await HR’s response** – HR will investigate the grievance and take appropriate action.",
+        "citations": [
+            {
+                "document_id": "HR008",
+                "source": "hr008.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Workplace Conduct Policy\nWORKPLACE CONDUCT POLICY\nEmployees are expected to maintain a professional and respectful work environment.\nHarassment and discrimination of any kind are strictly prohibited.\nEmployees must report any violations of this policy to their manager or the HR department."
+            },
+            {
+                "document_id": "HR010",
+                "source": "hr010.pdf",
+                "department": "HR",
+                "file_type": "pdf",
+                "chunk_id": 0,
+                "supporting_content": "Employee Grievance Policy\nEMPLOYEE GRIEVANCE POLICY\nEmployees have the right to file grievances regarding workplace issues.\nAll grievances must be submitted in writing and include relevant details.\nThe HR department will investigate all grievances and take appropriate action."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "HR008"
+        ],
+        "department": "HR",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q022",
+        "question": "Who investigates employee grievances?",
+        "expected_answer": "The HR department investigates all grievances and takes appropriate action.",
+        "rewritten_query": "Who is responsible for investigating employee grievances?",
+        "retrieved_document_ids": [
+            "HR010",
+            "HR008",
+            "HR007"
+        ],
+        "answer": "The HR department is responsible for investigating employee grievances.",
+        "citations": [
+            {
+                "document_id": "HR010",
+                "source": "hr010.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Employee Grievance Policy\nEMPLOYEE GRIEVANCE POLICY\nEmployees have the right to file grievances regarding workplace issues.\nAll grievances must be submitted in writing and include relevant details.\nThe HR department will investigate all grievances and take appropriate action."
+            },
+            {
+                "document_id": "HR008",
+                "source": "hr008.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR008\nDepartment: HR\nTitle: Workplace Conduct Policy\nContent: WORKPLACE CONDUCT POLICY\nEmployees are expected to maintain a professional and respectful work environment.\nHarassment and discrimination of any kind are strictly prohibited.\nEmployees must report any violations of this policy to their manager or the HR department."
+            },
+            {
+                "document_id": "HR007",
+                "source": "hr007.docx",
+                "department": "HR",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Recruitment Policy\nRECRUITMENT POLICY\nThe company follows a structured recruitment process to attract and select qualified candidates.\nAll job postings must be approved by the relevant department head.\nThe HR department is responsible for coordinating the recruitment process."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "HR010"
+        ],
+        "department": "HR",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q023",
+        "question": "What should employees do if they suspect their account has been compromised?",
+        "expected_answer": "Suspected account compromise must be reported immediately to the IT security team.",
+        "rewritten_query": "What actions should employees take if they believe their account has been compromised?",
+        "retrieved_document_ids": [
+            "IT002",
+            "IT007",
+            "IT006"
+        ],
+        "answer": "Employees must **report the suspected compromise immediately to the IT security team**.",
+        "citations": [
+            {
+                "document_id": "IT002",
+                "source": "it002.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Password Security Policy\nPASSWORD SECURITY POLICY\nPasswords must contain at least 12 characters.\nEmployees must not share their passwords.\nMulti-factor authentication is mandatory for\naccessing company systems.\nSuspected account compromise must be reported\nimmediately to the IT security team."
+            },
+            {
+                "document_id": "IT007",
+                "source": "it007.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Email Security Policy\nEMAIL SECURITY POLICY\nEmployees must not click on suspicious links or download attachments from unknown senders.\nAll email communications must be monitored for security threats.\nThe IT department is responsible for managing email security."
+            },
+            {
+                "document_id": "IT006",
+                "source": "it006.docx",
+                "department": "IT",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Software Installation Policy\nSOFTWARE INSTALLATION POLICY\nOnly approved software can be installed on company devices.\nEmployees must not install software without IT approval.\nThe IT department is responsible for managing software installations."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "IT002"
+        ],
+        "department": "IT",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q024",
+        "question": "Who approves invoices that exceed the designated approval threshold?",
+        "expected_answer": "The Finance Manager approves invoices exceeding the designated approval threshold.",
+        "rewritten_query": "Which person or role is responsible for approving invoices that exceed the designated approval threshold?",
+        "retrieved_document_ids": [
+            "FIN002",
+            "FIN005",
+            "FIN008"
+        ],
+        "answer": "The **Finance Manager** is responsible for approving invoices that exceed the designated approval threshold.",
+        "citations": [
+            {
+                "document_id": "FIN002",
+                "source": "fin002.txt",
+                "department": "Finance",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Invoice Processing Policy\nINVOICE PROCESSING POLICY\nAll vendor invoices must be submitted to\nthe Finance department.\nFinance verifies invoice details against\npurchase orders.\nThe Finance Manager approves invoices\nexceeding the designated approval threshold.\nApproved invoices are scheduled for payment."
+            },
+            {
+                "document_id": "FIN005",
+                "source": "fin005.txt",
+                "department": "Finance",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Procurement Policy\nPROCUREMENT POLICY\nAll purchases must be made through the approved\nvendor list.\nPurchase orders must be submitted to the Procurement\ndepartment.\nThe Procurement Manager approves purchase orders\nexceeding the designated approval threshold.\nApproved purchase orders are processed for delivery."
+            },
+            {
+                "document_id": "FIN008",
+                "source": "fin008.csv",
+                "department": "Finance",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: FIN008\nDepartment: Finance\nTitle: Vendor Management Policy\nContent: VENDOR MANAGEMENT POLICY\nAll vendors must be approved before engaging in business transactions.\nThe Procurement department is responsible for managing vendor relationships.\nVendors must meet specific criteria for approval.\nRegular reviews of vendor performance are conducted."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "FIN002"
+        ],
+        "department": "Finance",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q025",
+        "question": "How frequently are employee payroll payments distributed?",
+        "expected_answer": "Payroll is distributed on a bi-weekly basis.",
+        "rewritten_query": "How often are employee payroll payments distributed?",
+        "retrieved_document_ids": [
+            "FIN009",
+            "FIN007"
+        ],
+        "answer": "Payroll is distributed on a bi‑weekly basis.",
+        "citations": [
+            {
+                "document_id": "FIN009",
+                "source": "fin009.txt",
+                "department": "Finance",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Payroll Processing Policy\nPAYROLL PROCESSING POLICY\nAll payroll requests must be submitted through the approved system.\nThe Finance department is responsible for processing payroll.\nPayroll is distributed on a bi-weekly basis.\nAny discrepancies must be reported to the Finance department."
+            },
+            {
+                "document_id": "FIN007",
+                "source": "fin007.txt",
+                "department": "Finance",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Payment Processing Policy\nPAYMENT PROCESSING POLICY\nAll payment requests must be submitted through the approved system.\nThe Finance department is responsible for processing payments.\nPayments are made on a weekly basis.\nAny discrepancies must be reported to the Finance department."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "FIN009"
+        ],
+        "department": "Finance",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q026",
+        "question": "What attendance rate must employees maintain?",
+        "expected_answer": "Employees must maintain a minimum attendance rate of 90%.",
+        "rewritten_query": "What is the required attendance rate that employees must maintain?",
+        "retrieved_document_ids": [
+            "HR004",
+            "HR001",
+            "HR009"
+        ],
+        "answer": "The required attendance rate is **90%**.",
+        "citations": [
+            {
+                "document_id": "HR004",
+                "source": "hr004.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Employee Attendance Policy\nEMPLOYEE ATTENDANCE POLICY\nEmployees must maintain a minimum attendance rate of 90%.\nLate arrivals must be reported to the manager within 24 hours.\nEmployees are expected to notify their manager in case of absence."
+            },
+            {
+                "document_id": "HR001",
+                "source": "hr001.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Employee Leave Policy\nEMPLOYEE LEAVE POLICY\nEmployees are eligible for 20 paid leave days annually.\nEmployees must submit leave requests through the\nHR portal at least three working days in advance.\nThe reporting manager must approve the request.\nEmergency leave must be reported to the manager\nas soon as possible."
+            },
+            {
+                "document_id": "HR009",
+                "source": "hr009.pdf",
+                "department": "HR",
+                "file_type": "pdf",
+                "chunk_id": 0,
+                "supporting_content": "Training and Development Policy\nTRAINING AND DEVELOPMENT POLICY\nEmployees are encouraged to participate in training and development opportunities to enhance their s\nThe company provides various training programs, including technical skills development, leadership t\nEmployees must complete required training within the specified timeframes."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "HR004"
+        ],
+        "department": "HR",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q027",
+        "question": "What are the employee onboarding requirements, and within how many working days must onboarding be completed?",
+        "expected_answer": "New employees must complete onboarding within their first five working days. HR conducts orientation and collects employee documentation, while IT provides system credentials.",
+        "rewritten_query": "What are the employee onboarding requirements, and within how many working days must the onboarding process be completed?",
+        "retrieved_document_ids": [
+            "HR003",
+            "HR002",
+            "HR007"
+        ],
+        "answer": "**Employee onboarding requirements:**\n- HR conducts orientation and collects employee documentation.  \n- IT provides the employee with system credentials.  \n\n**Completion deadline:** The onboarding process must be finished within the employee’s first five working days.",
+        "citations": [
+            {
+                "document_id": "HR003",
+                "source": "hr003.txt",
+                "department": "HR",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Employee Onboarding Policy\nEMPLOYEE ONBOARDING POLICY\nNew employees must complete onboarding within\ntheir first five working days.\nHR conducts orientation and collects employee\ndocumentation.\nIT provides the employee with system credentials."
+            },
+            {
+                "document_id": "HR002",
+                "source": "hr002.csv",
+                "department": "HR",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: HR002\nDepartment: HR\nTitle: Remote Work Policy\nContent: REMOTE WORK POLICY\nEmployees may request remote work up to two days\nper week, subject to manager approval.\nEmployees must remain available during official\nworking hours.\nCompany devices must be used for work-related tasks."
+            },
+            {
+                "document_id": "HR007",
+                "source": "hr007.docx",
+                "department": "HR",
+                "file_type": "docx",
+                "chunk_id": 0,
+                "supporting_content": "Recruitment Policy\nRECRUITMENT POLICY\nThe company follows a structured recruitment process to attract and select qualified candidates.\nAll job postings must be approved by the relevant department head.\nThe HR department is responsible for coordinating the recruitment process."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "HR003"
+        ],
+        "department": "HR",
+        "question_type": "multi_part"
+    },
+    {
+        "question_id": "Q028",
+        "question": "What happens to company data when its retention period expires?",
+        "expected_answer": "Company data must be disposed of securely when the retention period expires.",
+        "rewritten_query": "What happens to a company’s data after its retention period expires?",
+        "retrieved_document_ids": [
+            "IT009",
+            "IT004"
+        ],
+        "answer": "After its retention period expires, a company’s data must be **disposed of securely**.",
+        "citations": [
+            {
+                "document_id": "IT009",
+                "source": "it009.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Data Retention Policy\nDATA RETENTION POLICY\nCompany data must be retained for the required period.\nData must be disposed of securely when the retention period expires.\nThe IT department is responsible for managing data retention."
+            },
+            {
+                "document_id": "IT004",
+                "source": "it004.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Data Backup Policy\nDATA BACKUP POLICY\nAll data must be backed up regularly.\nBackups must be stored in a secure location.\nThe IT department is responsible for managing backups."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "IT009"
+        ],
+        "department": "IT",
+        "question_type": "factual"
+    },
+    {
+        "question_id": "Q029",
+        "question": "What are the requirements for submitting an expense reimbursement claim?",
+        "expected_answer": "Employees can claim reimbursement for approved business-related expenses. Claims must be submitted within 30 days of the expense date, the reporting manager must approve the claim, and Finance verifies and processes eligible reimbursements.",
+        "rewritten_query": "What are the requirements for submitting an expense reimbursement claim?",
+        "retrieved_document_ids": [
+            "FIN001",
+            "FIN004"
+        ],
+        "answer": "To submit an expense reimbursement claim you must:\n\n1. Ensure the expense is **approved and business‑related**.  \n2. Submit the claim **within 30 days** of the expense date.  \n3. Obtain approval from the **reporting manager**.  \n4. Finance will then verify and process the claim.",
+        "citations": [
+            {
+                "document_id": "FIN001",
+                "source": "fin001.txt",
+                "department": "Finance",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Expense Reimbursement Policy\nEXPENSE REIMBURSEMENT POLICY\nEmployees can claim reimbursement for approved\nbusiness-related expenses.\nClaims must be submitted within 30 days of\nthe expense date.\nThe reporting manager must approve the claim.\nFinance verifies the claim and processes\neligible reimbursements."
+            },
+            {
+                "document_id": "FIN004",
+                "source": "fin004.csv",
+                "department": "Finance",
+                "file_type": "csv",
+                "chunk_id": 0,
+                "supporting_content": "Document ID: FIN004\nDepartment: Finance\nTitle: Travel Expense Policy\nContent: TRAVEL EXPENSE POLICY\nEmployees can claim reimbursement for approved\nbusiness-related travel expenses.\nClaims must be submitted within 30 days of\nthe expense date.\nThe reporting manager must approve the claim.\nFinance verifies the claim and processes\neligible reimbursements."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "FIN001"
+        ],
+        "department": "Finance",
+        "question_type": "multi_part"
+    },
+    {
+        "question_id": "Q030",
+        "question": "What is the company's policy on installing unapproved software?",
+        "expected_answer": "Only approved software can be installed on company devices. Employees must not install software without IT approval.",
+        "rewritten_query": "What is the company's policy regarding the installation of unapproved software?",
+        "retrieved_document_ids": [
+            "IT006",
+            "IT009",
+            "IT001"
+        ],
+        "answer": "Employees may **only install approved software**; installing unapproved software is prohibited unless IT approval is obtained.",
+        "citations": [
+            {
+                "document_id": "IT006",
+                "source": "it006.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Software Installation Policy\nSOFTWARE INSTALLATION POLICY\nOnly approved software can be installed on company devices.\nEmployees must not install software without IT approval.\nThe IT department is responsible for managing software installations."
+            },
+            {
+                "document_id": "IT009",
+                "source": "it009.pdf",
+                "department": "IT",
+                "file_type": "pdf",
+                "chunk_id": 0,
+                "supporting_content": "Data Retention Policy\nDATA RETENTION POLICY\nCompany data must be retained for the required period.\nData must be disposed of securely when the retention period expires.\nThe IT department is responsible for managing data retention."
+            },
+            {
+                "document_id": "IT001",
+                "source": "it001.txt",
+                "department": "IT",
+                "file_type": "txt",
+                "chunk_id": 0,
+                "supporting_content": "Production Access Policy\nPRODUCTION ACCESS POLICY\nEmployees must complete security training and\nobtain department manager approval.\nRequests must be submitted through the internal\naccess portal.\nThe department manager reviews the request.\nIT Administrator grants access after approval."
+            }
+        ],
+        "grounding_result": "SUPPORTED",
+        "relevant_document_ids": [
+            "IT006"
+        ],
+        "department": "IT",
+        "question_type": "factual"
+    }
+]

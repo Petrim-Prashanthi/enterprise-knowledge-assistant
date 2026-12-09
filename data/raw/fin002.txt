@@ -1,0 +1,16 @@
+Invoice Processing Policy
+
+
+            INVOICE PROCESSING POLICY
+
+            All vendor invoices must be submitted to
+            the Finance department.
+
+            Finance verifies invoice details against
+            purchase orders.
+
+            The Finance Manager approves invoices
+            exceeding the designated approval threshold.
+
+            Approved invoices are scheduled for payment.
+            

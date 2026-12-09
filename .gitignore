@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Virtual environments
+.venv/
+.venv314/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+src/evaluation/evaluation_results_backup_*.json

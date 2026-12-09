@@ -1,0 +1,15 @@
+Incident Response Policy
+
+
+            INCIDENT RESPONSE POLICY
+
+            Security incidents must be reported to the
+            IT security team immediately.
+
+            The security team investigates the incident.
+
+            Critical incidents must be escalated to the
+            IT Security Manager.
+
+            All incidents must be documented.
+            

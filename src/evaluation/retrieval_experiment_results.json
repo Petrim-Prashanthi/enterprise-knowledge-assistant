@@ -1,0 +1,1627 @@
+{
+    "basic_vector_search": [
+        {
+            "question_id": "Q001",
+            "question": "How many paid leave days are employees eligible for annually?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q002",
+            "question": "How far in advance must employees submit leave requests?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q003",
+            "question": "How many days per week can employees request remote work?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q004",
+            "question": "What must employees complete before requesting production access?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT001",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q005",
+            "question": "Within how many days must employees submit expense reimbursement claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q006",
+            "question": "What are the requirements for production access, and who approves the request?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT001",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q007",
+            "question": "How do employees request leave, and who must approve it?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q008",
+            "question": "What is the reimbursement submission deadline, and who processes eligible claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN001",
+                "FIN007"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q009",
+            "question": "What security measures are required for company passwords, and what should employees do if their account is compromised?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT005"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q010",
+            "question": "Who reviews annual budget proposals, and who approves the final budgets?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN010",
+                "FIN003"
+            ],
+            "relevant_document_ids": [
+                "FIN003"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q011",
+            "question": "How many days are allowed?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q012",
+            "question": "Who approves it?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR005",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q013",
+            "question": "What happens after approval?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT006",
+                "IT001"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q014",
+            "question": "Who processes them?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN002",
+                "FIN009"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q015",
+            "question": "Who handles such reports?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT001",
+                "IT003",
+                "IT007"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q016",
+            "question": "What is the company's maternity leave duration?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q017",
+            "question": "How many days of paternity leave are employees entitled to?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q018",
+            "question": "What is the maximum password age before employees must change their passwords?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT008"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q019",
+            "question": "What is the exact monetary limit for expense reimbursement claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q020",
+            "question": "What is the company's annual employee bonus amount?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR006",
+                "HR001"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q021",
+            "question": "What should employees do if they experience a workplace policy violation?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR010",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR008"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q022",
+            "question": "Who investigates employee grievances?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR010",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR010"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q023",
+            "question": "What should employees do if they suspect their account has been compromised?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT007"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q024",
+            "question": "Who approves invoices that exceed the designated approval threshold?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN002",
+                "FIN007"
+            ],
+            "relevant_document_ids": [
+                "FIN002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q025",
+            "question": "How frequently are employee payroll payments distributed?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN009",
+                "FIN007"
+            ],
+            "relevant_document_ids": [
+                "FIN009"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q026",
+            "question": "What attendance rate must employees maintain?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR004",
+                "HR001"
+            ],
+            "relevant_document_ids": [
+                "HR004"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q027",
+            "question": "What are the employee onboarding requirements, and within how many working days must onboarding be completed?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR003"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q028",
+            "question": "What happens to company data when its retention period expires?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT009",
+                "IT004"
+            ],
+            "relevant_document_ids": [
+                "IT009"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q029",
+            "question": "What are the requirements for submitting an expense reimbursement claim?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q030",
+            "question": "What is the company's policy on installing unapproved software?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT006",
+                "IT001"
+            ],
+            "relevant_document_ids": [
+                "IT006"
+            ],
+            "question_type": "factual"
+        }
+    ],
+    "hybrid_search": [
+        {
+            "question_id": "Q001",
+            "question": "How many paid leave days are employees eligible for annually?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR006",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q002",
+            "question": "How far in advance must employees submit leave requests?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q003",
+            "question": "How many days per week can employees request remote work?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q004",
+            "question": "What must employees complete before requesting production access?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT001",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q005",
+            "question": "Within how many days must employees submit expense reimbursement claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q006",
+            "question": "What are the requirements for production access, and who approves the request?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT001",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q007",
+            "question": "How do employees request leave, and who must approve it?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q008",
+            "question": "What is the reimbursement submission deadline, and who processes eligible claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001",
+                "FIN007"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q009",
+            "question": "What security measures are required for company passwords, and what should employees do if their account is compromised?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT009",
+                "IT005"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q010",
+            "question": "Who reviews annual budget proposals, and who approves the final budgets?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN010",
+                "FIN008",
+                "FIN003"
+            ],
+            "relevant_document_ids": [
+                "FIN003"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q011",
+            "question": "How many days are allowed?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q012",
+            "question": "Who approves it?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR010",
+                "HR005",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q013",
+            "question": "What happens after approval?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT006",
+                "IT001"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q014",
+            "question": "Who processes them?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN009",
+                "FIN001",
+                "FIN002"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q015",
+            "question": "Who handles such reports?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT009",
+                "IT001",
+                "IT003",
+                "IT010",
+                "IT007"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q016",
+            "question": "What is the company's maternity leave duration?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR007",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q017",
+            "question": "How many days of paternity leave are employees entitled to?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR004",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q018",
+            "question": "What is the maximum password age before employees must change their passwords?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT007",
+                "IT008"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q019",
+            "question": "What is the exact monetary limit for expense reimbursement claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q020",
+            "question": "What is the company's annual employee bonus amount?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR006",
+                "HR001",
+                "HR009",
+                "HR005"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q021",
+            "question": "What should employees do if they experience a workplace policy violation?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR010",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR008"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q022",
+            "question": "Who investigates employee grievances?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR010",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR010"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q023",
+            "question": "What should employees do if they suspect their account has been compromised?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT006",
+                "IT007"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q024",
+            "question": "Who approves invoices that exceed the designated approval threshold?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN002",
+                "FIN007",
+                "FIN005"
+            ],
+            "relevant_document_ids": [
+                "FIN002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q025",
+            "question": "How frequently are employee payroll payments distributed?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN009",
+                "FIN007"
+            ],
+            "relevant_document_ids": [
+                "FIN009"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q026",
+            "question": "What attendance rate must employees maintain?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR004",
+                "HR001",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR004"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q027",
+            "question": "What are the employee onboarding requirements, and within how many working days must onboarding be completed?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR003"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q028",
+            "question": "What happens to company data when its retention period expires?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT009",
+                "IT004"
+            ],
+            "relevant_document_ids": [
+                "IT009"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q029",
+            "question": "What are the requirements for submitting an expense reimbursement claim?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q030",
+            "question": "What is the company's policy on installing unapproved software?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT006",
+                "IT001",
+                "IT007"
+            ],
+            "relevant_document_ids": [
+                "IT006"
+            ],
+            "question_type": "factual"
+        }
+    ],
+    "hybrid_reranking": [
+        {
+            "question_id": "Q001",
+            "question": "How many paid leave days are employees eligible for annually?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR006",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q002",
+            "question": "How far in advance must employees submit leave requests?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q003",
+            "question": "How many days per week can employees request remote work?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q004",
+            "question": "What must employees complete before requesting production access?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT001",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q005",
+            "question": "Within how many days must employees submit expense reimbursement claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q006",
+            "question": "What are the requirements for production access, and who approves the request?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT001",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q007",
+            "question": "How do employees request leave, and who must approve it?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q008",
+            "question": "What is the reimbursement submission deadline, and who processes eligible claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN001",
+                "FIN004",
+                "FIN007"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q009",
+            "question": "What security measures are required for company passwords, and what should employees do if their account is compromised?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT009",
+                "IT005"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q010",
+            "question": "Who reviews annual budget proposals, and who approves the final budgets?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN010",
+                "FIN008",
+                "FIN003"
+            ],
+            "relevant_document_ids": [
+                "FIN003"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q011",
+            "question": "How many days are allowed?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q012",
+            "question": "Who approves it?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR005",
+                "HR010",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q013",
+            "question": "What happens after approval?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT006",
+                "IT001"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q014",
+            "question": "Who processes them?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN002",
+                "FIN009",
+                "FIN001",
+                "FIN004"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q015",
+            "question": "Who handles such reports?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT009",
+                "IT001",
+                "IT003",
+                "IT010",
+                "IT007"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q016",
+            "question": "What is the company's maternity leave duration?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR007",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q017",
+            "question": "How many days of paternity leave are employees entitled to?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR004",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q018",
+            "question": "What is the maximum password age before employees must change their passwords?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT008",
+                "IT002",
+                "IT007"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q019",
+            "question": "What is the exact monetary limit for expense reimbursement claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q020",
+            "question": "What is the company's annual employee bonus amount?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR006",
+                "HR001",
+                "HR009",
+                "HR005"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q021",
+            "question": "What should employees do if they experience a workplace policy violation?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR010",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR008"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q022",
+            "question": "Who investigates employee grievances?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR010",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR010"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q023",
+            "question": "What should employees do if they suspect their account has been compromised?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT006",
+                "IT007"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q024",
+            "question": "Who approves invoices that exceed the designated approval threshold?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN002",
+                "FIN007",
+                "FIN005"
+            ],
+            "relevant_document_ids": [
+                "FIN002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q025",
+            "question": "How frequently are employee payroll payments distributed?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN009",
+                "FIN007"
+            ],
+            "relevant_document_ids": [
+                "FIN009"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q026",
+            "question": "What attendance rate must employees maintain?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR004",
+                "HR001",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR004"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q027",
+            "question": "What are the employee onboarding requirements, and within how many working days must onboarding be completed?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR003"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q028",
+            "question": "What happens to company data when its retention period expires?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT009",
+                "IT004"
+            ],
+            "relevant_document_ids": [
+                "IT009"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q029",
+            "question": "What are the requirements for submitting an expense reimbursement claim?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q030",
+            "question": "What is the company's policy on installing unapproved software?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT006",
+                "IT001",
+                "IT007"
+            ],
+            "relevant_document_ids": [
+                "IT006"
+            ],
+            "question_type": "factual"
+        }
+    ],
+    "query_transformation": [
+        {
+            "question_id": "Q001",
+            "question": "How many paid leave days are employees eligible for annually?",
+            "rewritten_query": "What is the annual paid leave entitlement for employees?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR006",
+                "HR001",
+                "HR005"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q002",
+            "question": "How far in advance must employees submit leave requests?",
+            "rewritten_query": "What is the required notice period for employees to submit leave requests?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR004",
+                "HR001",
+                "HR009"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q003",
+            "question": "How many days per week can employees request remote work?",
+            "rewritten_query": "What is the maximum number of days per week that employees can request to work remotely?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q004",
+            "question": "What must employees complete before requesting production access?",
+            "rewritten_query": "What steps must employees complete before requesting production access?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT001",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q005",
+            "question": "Within how many days must employees submit expense reimbursement claims?",
+            "rewritten_query": "What is the deadline in days for employees to submit expense reimbursement claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q006",
+            "question": "What are the requirements for production access, and who approves the request?",
+            "rewritten_query": "What are the requirements to obtain production access, and who approves the request?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT001",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q007",
+            "question": "How do employees request leave, and who must approve it?",
+            "rewritten_query": "What is the procedure for employees to request leave, and who is responsible for approving it?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR007",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q008",
+            "question": "What is the reimbursement submission deadline, and who processes eligible claims?",
+            "rewritten_query": "What is the reimbursement submission deadline, and who processes eligible claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN001",
+                "FIN004",
+                "FIN007"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q009",
+            "question": "What security measures are required for company passwords, and what should employees do if their account is compromised?",
+            "rewritten_query": "What security measures must be implemented for company passwords, and what steps should employees take if their account is compromised?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q010",
+            "question": "Who reviews annual budget proposals, and who approves the final budgets?",
+            "rewritten_query": "Which roles or positions are responsible for reviewing annual budget proposals, and which roles or positions are responsible for approving the final budgets?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN010",
+                "FIN003"
+            ],
+            "relevant_document_ids": [
+                "FIN003"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q011",
+            "question": "How many days are allowed?",
+            "rewritten_query": "How many paid leave days are employees allowed annually?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR006",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q012",
+            "question": "Who approves it?",
+            "rewritten_query": "Who approves the leave request submitted by employees?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR001",
+                "HR010"
+            ],
+            "relevant_document_ids": [
+                "HR001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q013",
+            "question": "What happens after approval?",
+            "rewritten_query": "What happens after the department manager approves a production access request?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT001",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q014",
+            "question": "Who processes them?",
+            "rewritten_query": "Who processes the expense reimbursement claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q015",
+            "question": "Who handles such reports?",
+            "rewritten_query": "Which team handles reports of suspected account compromise?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT009",
+                "IT003",
+                "IT008"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "follow_up"
+        },
+        {
+            "question_id": "Q016",
+            "question": "What is the company's maternity leave duration?",
+            "rewritten_query": "What is the duration of the company's maternity leave?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR007",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q017",
+            "question": "How many days of paternity leave are employees entitled to?",
+            "rewritten_query": "What is the number of days of paternity leave that employees are entitled to?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR004",
+                "HR001",
+                "HR002"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q018",
+            "question": "What is the maximum password age before employees must change their passwords?",
+            "rewritten_query": "What is the maximum password age employees must use before they are required to change their passwords?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT009",
+                "IT008"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q019",
+            "question": "What is the exact monetary limit for expense reimbursement claims?",
+            "rewritten_query": "What is the exact monetary limit for expense reimbursement claims?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q020",
+            "question": "What is the company's annual employee bonus amount?",
+            "rewritten_query": "What is the company's annual employee bonus amount?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR006",
+                "HR001",
+                "HR009",
+                "HR005"
+            ],
+            "relevant_document_ids": [],
+            "question_type": "unanswerable"
+        },
+        {
+            "question_id": "Q021",
+            "question": "What should employees do if they experience a workplace policy violation?",
+            "rewritten_query": "What steps should an employee take if they encounter a violation of workplace policies?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR010",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR008"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q022",
+            "question": "Who investigates employee grievances?",
+            "rewritten_query": "Who is responsible for investigating employee grievances?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR007",
+                "HR010",
+                "HR008"
+            ],
+            "relevant_document_ids": [
+                "HR010"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q023",
+            "question": "What should employees do if they suspect their account has been compromised?",
+            "rewritten_query": "What actions should employees take if they believe their account has been compromised?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT002",
+                "IT006",
+                "IT007"
+            ],
+            "relevant_document_ids": [
+                "IT002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q024",
+            "question": "Who approves invoices that exceed the designated approval threshold?",
+            "rewritten_query": "Which person or role is responsible for approving invoices that exceed the designated approval threshold?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN002",
+                "FIN008",
+                "FIN005"
+            ],
+            "relevant_document_ids": [
+                "FIN002"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q025",
+            "question": "How frequently are employee payroll payments distributed?",
+            "rewritten_query": "How often are employee payroll payments distributed?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN009",
+                "FIN007"
+            ],
+            "relevant_document_ids": [
+                "FIN009"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q026",
+            "question": "What attendance rate must employees maintain?",
+            "rewritten_query": "What is the required attendance rate that employees must maintain?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR004",
+                "HR001",
+                "HR009"
+            ],
+            "relevant_document_ids": [
+                "HR004"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q027",
+            "question": "What are the employee onboarding requirements, and within how many working days must onboarding be completed?",
+            "rewritten_query": "What are the employee onboarding requirements, and within how many working days must the onboarding process be completed?",
+            "department": "HR",
+            "retrieved_document_ids": [
+                "HR003",
+                "HR007",
+                "HR002"
+            ],
+            "relevant_document_ids": [
+                "HR003"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q028",
+            "question": "What happens to company data when its retention period expires?",
+            "rewritten_query": "What happens to a company\u2019s data after its retention period expires?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT009",
+                "IT004"
+            ],
+            "relevant_document_ids": [
+                "IT009"
+            ],
+            "question_type": "factual"
+        },
+        {
+            "question_id": "Q029",
+            "question": "What are the requirements for submitting an expense reimbursement claim?",
+            "rewritten_query": "What are the requirements for submitting an expense reimbursement claim?",
+            "department": "Finance",
+            "retrieved_document_ids": [
+                "FIN004",
+                "FIN001"
+            ],
+            "relevant_document_ids": [
+                "FIN001"
+            ],
+            "question_type": "multi_part"
+        },
+        {
+            "question_id": "Q030",
+            "question": "What is the company's policy on installing unapproved software?",
+            "rewritten_query": "What is the company's policy regarding the installation of unapproved software?",
+            "department": "IT",
+            "retrieved_document_ids": [
+                "IT006",
+                "IT001",
+                "IT009"
+            ],
+            "relevant_document_ids": [
+                "IT006"
+            ],
+            "question_type": "factual"
+        }
+    ]
+}

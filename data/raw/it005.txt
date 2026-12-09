@@ -1,0 +1,11 @@
+Network Security Policy
+
+
+            NETWORK SECURITY POLICY
+
+            Access to the company network is restricted to authorized users only.
+
+            All network traffic must be monitored for suspicious activity.
+
+            The IT department is responsible for maintaining network security.
+            
